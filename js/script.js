@@ -164,7 +164,7 @@ const translations = {
         khushu: "Khushu App",
         khushu_type: "Islamic Progressive Web App (PWA)",
         alpharaum: "Alpharaum Umzug",
-        alpharaum_type: "Logistics, AI Quoting & Admin Platform",
+        alpharaum_type: "Logistics Platform & Installable PWA App",
         selina: "Kartenlegen (Selina Zazou)",
         selina_type: "Consulting & Booking Platform",
       },
@@ -248,8 +248,8 @@ const translations = {
         desc: "An elegant online store for perfumes featuring a modern design, product catalog, and seamless user experience.",
       },
       p6: {
-        type: "Enterprise Logistics Platform",
-        desc: "A full-stack relocation and logistics platform for Alpharaum Umzug in Germany, featuring fixed-price quoting, Gemini AI advisor, DIN 5008 PDF invoicing, and an RBAC admin portal.",
+        type: "Enterprise Logistics Platform & PWA App",
+        desc: "A full-stack relocation platform & installable Mobile/Desktop App (PWA) for Alpharaum Umzug in Germany, featuring fixed-price quoting, Gemini AI advisor, DIN 5008 PDF invoicing, and an RBAC admin portal.",
       },
       p7: {
         type: "E-Commerce & Corporate Platform",
@@ -367,7 +367,7 @@ const translations = {
         khushu: "Khushu App",
         khushu_type: "Islamische Progressive Web App (PWA)",
         alpharaum: "Alpharaum Umzug",
-        alpharaum_type: "Umzugslogistik, KI-Angebot & Verwaltung",
+        alpharaum_type: "Logistik-Plattform & installierbare PWA-App",
         selina: "Kartenlegen (Selina Zazou)",
         selina_type: "Beratungs- & Buchungsplattform",
       },
@@ -451,8 +451,8 @@ const translations = {
         desc: "Ein eleganter Online-Shop für Parfüms mit modernem Design, Produktkatalog und nahtloser Benutzererfahrung.",
       },
       p6: {
-        type: "Enterprise Logistik-Plattform",
-        desc: "Eine Full-Stack-Plattform für Alpharaum Umzug in Deutschland mit Festpreis-Kalkulator, Gemini-KI-Berater, DIN-5008-PDF-Rechnungen und RBAC-Verwaltungsportal.",
+        type: "Logistik-Plattform & PWA-App",
+        desc: "Full-Stack-Plattform & direkt installierbare App (PWA) für Alpharaum Umzug in Deutschland – mit Festpreis-Kalkulator, Gemini-KI-Berater, DIN-5008-PDF-Rechnungen und RBAC-Verwaltungsportal.",
       },
       p7: {
         type: "E-Commerce & Unternehmensplattform",
@@ -570,7 +570,7 @@ const translations = {
         khushu: "تطبيق خُشوع",
         khushu_type: "تطبيق إسلامي ويب متقدم (PWA)",
         alpharaum: "ألفاروم للنقل (Alpharaum Umzug)",
-        alpharaum_type: "منصة نقل ذكية وفواتير رسمية وإدارة متكاملة",
+        alpharaum_type: "منصة نقل ذكية وتطبيق ويب قابل للتثبيت (PWA)",
         selina: "كارتن ليجن (Selina Zazou)",
         selina_type: "منصة حجز استشارات ودفع إلكتروني",
       },
@@ -654,8 +654,8 @@ const translations = {
         desc: "متجر إلكتروني أنيق للعطور يتميز بتصميم عصري وكتالوج منتجات وتجربة مستخدم سلسة.",
       },
       p6: {
-        type: "منصة نقل ولوجستيات متكاملة",
-        desc: "منصة متكاملة لشركة Alpharaum Umzug في ألمانيا، تشمل حاسبة السعر الثابت، مستشار ذكاء اصطناعي Gemini، فواتير PDF بمعيار DIN 5008، ولوحة إدارة بصلاحيات RBAC.",
+        type: "منصة نقل وتطبيق PWA قابل للتثبيت",
+        desc: "منصة متكاملة وتطبيق قابل للتثبيت على الهاتف والكمبيوتر (PWA) لشركة Alpharaum Umzug في ألمانيا، تشمل حاسبة السعر الثابت، مستشار Gemini AI، فواتير DIN 5008، ولوحة إدارة RBAC.",
       },
       p7: {
         type: "منصة تجارية وموقع شركة",

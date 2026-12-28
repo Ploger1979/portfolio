@@ -46,7 +46,7 @@ A curated selection of live production web applications and enterprise platforms
 
 | Project | Tech Stack | Live Demo | Repository |
 | :--- | :--- | :---: | :---: |
-| **🚚 Alpharaum Umzug** | Next.js 16, React 19, Gemini AI, RBAC Admin, DIN 5008 PDF Invoices, MongoDB | [Live Website](https://alpharaum-umzug.de/) | [GitHub Code](https://github.com/Ploger1979/alpharaum-umzug) |
+| **🚚 Alpharaum Umzug** | Next.js 16, React 19, Installable PWA App, Gemini AI, RBAC Admin, DIN 5008 PDF Invoices, MongoDB | [Live Website](https://alpharaum-umzug.de/) | [GitHub Code](https://github.com/Ploger1979/alpharaum-umzug) |
 | **🤖 Project-X KI** | Next.js 15, AI Automation, Enterprise Ticket Management | — | [GitHub Code](https://github.com/Ploger1979/project-x-ki) |
 | **🔮 Selina Zazou (Kartenlegen)** | React 18, Vite, Framer Motion, PayPal Smart Buttons, MongoDB | [Live Website](https://kartenlegen-selinazazou.org/) | [GitHub Code](https://github.com/Ploger1979/kartenlegen-website) |
 | **🛏️ Al-Najah Company** | Next.js 15, React 19, E-Commerce & Manufacturing, 4-Tier RBAC, Playwright | [Live Website](https://alnajah-company.com/) | [GitHub Code](https://github.com/Ploger1979/alnajah-project) |
