@@ -52,7 +52,7 @@ A curated selection of live production web applications and enterprise platforms
 | **🛏️ Al-Najah Company** | Next.js 15, React 19, E-Commerce & Manufacturing, 4-Tier RBAC, Playwright | [Live Website](https://alnajah-company.com/) | [GitHub Code](https://github.com/Ploger1979/alnajah-project) |
 | **🌙 Khushu App** | Next.js 16, PWA Offline-First, Serwist, Web Audio API, Authentic Adhkar | [Live Demo](https://khushu-app.netlify.app/) | [GitHub Code](https://github.com/Ploger1979/Khushu) |
 | **✨ Al Siraj Perfumes** | Next.js 15, Luxury Perfumery E-Commerce, MongoDB, Cloudinary | [Live Website](https://alsiraj-perfumes.com/) | [GitHub Code](https://github.com/Ploger1979/alsiraj-perfumes-shop) |
-| **🌿 Nabatek Dawak** | Next.js 15, React 19, Multilingual Botanical Encyclopedia, i18next | [Live Demo](https://nabatek-dawak.netlify.app/) | [GitHub Code](https://github.com/Ploger1979/nabatek-dawak) |
+| **🌿 Nabatek Dawak** | Next.js 15, React 19, 7 Languages, Offline PWA App, i18next, Framer Motion | [Live Demo](https://nabatek-dawak.netlify.app/) | [GitHub Code](https://github.com/Ploger1979/nabatek-dawak) |
 
 ---
 

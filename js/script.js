@@ -240,8 +240,8 @@ const translations = {
       },
       p4: {
         title: "Nabatek Dawak (نباتك 🌿 دواك)",
-        type: "Botanical & Natural Health Platform",
-        desc: "A modern digital platform for medicinal herbs and natural remedies, featuring multilingual support, dark mode, and clean reading UX.",
+        type: "Botanical Encyclopedia & Offline PWA App",
+        desc: "A multilingual herbal medicine encyclopedia (7 languages) & installable offline PWA app featuring instant live search, favorites, safety warnings, and a modern Dark Emerald UI.",
       },
       p5: {
         type: "E-Commerce Store",
@@ -443,8 +443,8 @@ const translations = {
       },
       p4: {
         title: "Nabatek Dawak (نباتك 🌿 دواك)",
-        type: "Naturheilkunde & Wissensplattform",
-        desc: "Eine moderne, mehrsprachige Plattform für Heilpflanzen und Naturheilkunde mit optimierter Lesbarkeit und Dark-Mode-First-Design.",
+        type: "Naturheilkunde-Plattform & Offline-PWA",
+        desc: "Mehrsprachige Heilpflanzen-Enzyklopädie (7 Sprachen) & installierbare Offline-PWA-App mit Live-Suche, Favoriten, Warnhinweisen und modernem Dark-Emerald-Design.",
       },
       p5: {
         type: "E-Commerce / Shop",
@@ -646,8 +646,8 @@ const translations = {
       },
       p4: {
         title: "نباتك 🌿 دواك",
-        type: "موسوعة الأعشاب والطب البديل",
-        desc: "منصة ويب متكاملة لعلوم الأعشاب الطبية والعلاجات الطبيعية، بتصميم عصري يدعم تعدد اللغات، الوضع المظلم، وتجربة تصفح سلسة.",
+        type: "موسوعة الأعشاب وتطبيق PWA أوفلاين",
+        desc: "موسوعة رقمية للأعشاب الطبية والطب البديل تدعم 7 لغات وتعمل كتطبيق PWA قابل للتثبيت بدون إنترنت، مع بحث فوري ومفضلة ومحاذير صحية وتصميم Dark Emerald عصري.",
       },
       p5: {
         type: "متجر إلكتروني",
